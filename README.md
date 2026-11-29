@@ -1,12 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Pedro%20Miguel&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=55&descSize=15"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=160&section=header&text=Pedro%20Miguel&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=58&descSize=15"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hello%2C+World!;Computer+Science+Student;Passionate+about+Technology;Always+Learning+Something+New" />
-
-<br>
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-ataide-costa/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pmac0S)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pmacosta.oficial@gmail.com)
 [![View Project](https://img.shields.io/badge/View_Project-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuk1407/Projeto-de-FP)
@@ -15,23 +12,17 @@
 
 ---
 
-## About me:
+## About me
 
-I'm a Computer Science student at CESAR School,
-passionate about technology, problem-solving and
-understanding how computers work.
+Hi! I'm Pedro Miguel, a Computer Science student at **CESAR School**, based in Recife, Brazil.
 
-Currently learning Python. Eventually taking Linus Torvalds' job.
+I'm passionate about **software development, computer hardware and understanding how technology works beyond the screen**. I enjoy solving problems, exploring new technologies and turning ideas into meaningful projects.
 
-- 🎓 Computer Science student at CESAR School
-- 📍 Recife, Pernambuco, Brazil
-- 💻 Interested in software development
-- 🧠 Curious about computer hardware 
-- 🌱 Always learning and exploring new technologies
-- 🚀 Developing academic and personal projects
+Feel free to explore my repositories and follow my journey.
 
 ---
 
+## Tech Stack
 
 ### Languages
 
@@ -54,26 +45,29 @@ Currently learning Python. Eventually taking Linus Torvalds' job.
 
 ---
 
+## Featured Project
 
-## 📊 GitHub Statistics
+### [SentinelaLog](https://github.com/yuk1407/Projeto-de-FP)
 
-<div align="center">
+An access monitoring and security system developed in Python as an academic project at CESAR School.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pmac0S&show_icons=true&theme=github_dark&hide_border=true"/>
+The system focuses on access management, suspicious activity detection, security logs and artificial intelligence integration.
 
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pmac0S&layout=compact&theme=github_dark&hide_border=true"/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=pmac0S&theme=github-dark-blue&hide_border=true"/>
-
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-21262d?style=flat-square)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-1f6feb?style=flat-square)
 
 ---
 
-## 📈 Contribution Activity
+## GitHub Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pmac0S&theme=github_dark"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pmac0S&theme=github_dark" alt="Contribution Activity"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pmac0S&theme=github_dark" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pmac0S&theme=github_dark" alt="Languages"/>
 
 </div>
 
@@ -86,5 +80,11 @@ Currently learning Python. Eventually taking Linus Torvalds' job.
 Surpass [Linus Torvalds](https://github.com/torvalds) in commits.
 
 *He just doesn't know we're competing yet.*
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=pmac0S&color=1f6feb&style=flat-square&label=Profile+Views"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=80&section=footer"/>
 
 </div>
