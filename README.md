@@ -32,7 +32,6 @@ Currently learning Python. Eventually taking Linus Torvalds' job.
 
 ---
 
-## 🛠️ Tech Stack
 
 ### Languages
 
