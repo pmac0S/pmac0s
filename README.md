@@ -45,7 +45,7 @@ solutions that can make a difference.
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,arduino" />
-  <img src="https://cdn.simpleicons.org/slack" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" width="48" height="48" alt="Slack" />
 </div>
 
 ### Operating Systems
