@@ -18,7 +18,7 @@ Hi! I'm Pedro Miguel, a Computer Science student at **CESAR School**, based in R
 
 I'm passionate about **software development, computer hardware and understanding how technology works beyond the screen**. I enjoy solving problems, exploring new technologies and turning ideas into meaningful projects.
 
-Feel free to explore my repositories and follow my journey.
+Currently learning Python. Eventually taking [Linus Torvalds](https://github.com/torvalds)' job.
 
 ---
 
