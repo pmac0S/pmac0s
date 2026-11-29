@@ -9,6 +9,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pmac0S)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pmacosta.oficial@gmail.com)
+[![View Project](https://img.shields.io/badge/View_Project-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuk1407/Projeto-de-FP)
 
 </div>
 
@@ -54,20 +55,6 @@ Currently learning Python. Eventually taking Linus Torvalds' job.
 
 ---
 
-## 🚀 Featured Project
-
-### 🔐 SentinelaLog
-
-An access monitoring and security system developed
-in Python as an academic project at CESAR School.
-
-The system focuses on access management, suspicious
-activity detection, security logs and artificial
-intelligence integration.
-
-[![Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuk1407/Projeto-de-FP)
-
----
 
 ## 📊 GitHub Statistics
 
