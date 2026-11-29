@@ -44,7 +44,8 @@ solutions that can make a difference.
 ### Tools & Technologies
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,arduino" />
+  <img src="https://cdn.simpleicons.org/slack" width="48" height="48" />
 </div>
 
 ### Operating Systems
