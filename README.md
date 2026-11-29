@@ -15,7 +15,7 @@
 
 ---
 
-## 👨‍💻 About me
+## About me:
 
 I'm a Computer Science student at CESAR School,
 passionate about technology, problem-solving and
