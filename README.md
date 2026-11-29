@@ -88,7 +88,7 @@ intelligence integration.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pmac0S&theme=github-compact&hide_border=true&area=true"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pmac0S&theme=github_dark"/>
 
 </div>
 
