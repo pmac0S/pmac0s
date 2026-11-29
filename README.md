@@ -20,14 +20,12 @@ I'm a Computer Science student at CESAR School,
 passionate about technology, problem-solving and
 understanding how computers work.
 
-I believe technology is more than writing code.
-It's about curiosity, creativity and building
-solutions that can make a difference.
+Currently learning Python. Eventually taking Linus Torvalds' job.
 
 - 🎓 Computer Science student at CESAR School
 - 📍 Recife, Pernambuco, Brazil
 - 💻 Interested in software development
-- 🧠 Curious about computer hardware and software
+- 🧠 Curious about computer hardware 
 - 🌱 Always learning and exploring new technologies
 - 🚀 Developing academic and personal projects
 
@@ -97,10 +95,10 @@ intelligence integration.
 
 <div align="center">
 
-*"Always curious. Always learning."*
+### 🎯 My ultimate goal
 
-<img src="https://komarev.com/ghpvc/?username=pmac0S&color=1f6feb&style=flat-square&label=Profile+Views"/>
+Surpass [Linus Torvalds](https://github.com/torvalds) in commits.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer"/>
+*He just doesn't know we're competing yet.*
 
 </div>
