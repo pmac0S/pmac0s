@@ -18,7 +18,7 @@ Hi! I'm Pedro Costa, a Computer Science student at **CESAR School**, based in Re
 
 I'm passionate about **software development, computer hardware and understanding how technology works beyond the screen**. I enjoy solving problems, exploring new technologies and turning ideas into meaningful projects.
 
-Currently learning Python. Eventually taking [Linus Torvalds](https://github.com/torvalds)' job.
+My dream is to one day surpass [Linus Torvalds](https://github.com/torvalds) in the number of commits on GitHub.
 
 ---
 
