@@ -23,54 +23,32 @@ My dream is to one day surpass [Linus Torvalds](https://github.com/torvalds) in 
 ---
 
 
+
 ## Tech Stack
 
 ### Languages
 
-<a href="https://www.python.org/">
-  <img src="https://skillicons.dev/icons?i=python" width="48" alt="Python"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-  <img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-  <img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-  <img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript"/>
-</a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript"/></a>
 
 ### Tools & Technologies
 
-<a href="https://git-scm.com/">
-  <img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/>
-</a>
-<a href="https://github.com/">
-  <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/>
-</a>
-<a href="https://code.visualstudio.com/">
-  <img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code"/>
-</a>
-<a href="https://www.figma.com/">
-  <img src="https://skillicons.dev/icons?i=figma" width="48" alt="Figma"/>
-</a>
-<a href="https://www.arduino.cc/">
-  <img src="https://skillicons.dev/icons?i=arduino" width="48" alt="Arduino"/>
-</a>
-<a href="https://slack.com/">
-  <img src="https://cdn.simpleicons.org/slack" width="48" alt="Slack"/>
-</a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code"/></a>
+<a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="48" alt="Figma"/></a>
+<a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" width="48" alt="Arduino"/></a>
+<a href="https://slack.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" width="48" alt="Slack"/></a>
 
 ### Operating Systems
 
-<a href="https://www.apple.com/macos/">
-  <img src="https://skillicons.dev/icons?i=apple" width="48" alt="macOS"/>
-</a>
-<a href="https://www.microsoft.com/windows/">
-  <img src="https://skillicons.dev/icons?i=windows" width="48" alt="Windows"/>
-</a>
+<a href="https://www.apple.com/macos/"><img src="https://skillicons.dev/icons?i=apple" width="48" alt="macOS"/></a>
+<a href="https://www.microsoft.com/windows/"><img src="https://skillicons.dev/icons?i=windows" width="48" alt="Windows"/></a>
 
 ---
+
 
 
 ## Featured Project
