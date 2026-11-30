@@ -14,7 +14,7 @@
 
 ## About me
 
-Hi! I'm Pedro Miguel, a Computer Science student at **CESAR School**, based in Recife, Brazil.
+Hi! I'm Pedro Costa, a Computer Science student at **CESAR School**, based in Recife, Brazil.
 
 I'm passionate about **software development, computer hardware and understanding how technology works beyond the screen**. I enjoy solving problems, exploring new technologies and turning ideas into meaningful projects.
 
