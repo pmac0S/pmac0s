@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=160&section=header&text=Pedro%20Miguel&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=58&descSize=15"/>
@@ -7,8 +6,12 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pmac0S)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pmacosta.oficial@gmail.com)
 [![View Project](https://img.shields.io/badge/View_Project-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuk1407/Projeto-de-FP)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292e?style=for-the-badge&logo=safari&logoColor=white)](https://pmac0s.github.io/)
 
 </div>
+
+---
+
 
 ---
 
