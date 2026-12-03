@@ -84,11 +84,6 @@ The system focuses on access management, suspicious activity detection, security
 
 <div align="center">
 
-### 🎯 My ultimate goal
-
-Surpass [Linus Torvalds](https://github.com/torvalds) in commits.
-
-*He just doesn't know we're competing yet.*
 
 <br>
 
