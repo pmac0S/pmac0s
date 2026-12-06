@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=160&section=header&text=Pedro%20Miguel&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=58&descSize=15"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=160&section=header&text=Pedro%20Ataide&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=58&descSize=15"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-ataide-costa/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pmac0S)
