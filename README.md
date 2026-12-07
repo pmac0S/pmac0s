@@ -72,15 +72,5 @@ The system focuses on access management, suspicious activity detection, security
 
 ---
 
-<div align="center">
-
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=pmac0S&color=1f6feb&style=flat-square&label=Profile+Views"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=80&section=footer"/>
-
-</div>
 
 
