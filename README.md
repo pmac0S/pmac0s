@@ -1,18 +1,21 @@
 
 
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,100:f5f5f7&height=160&section=header&text=Pedro%20Ataide&fontSize=42&fontColor=1d1d1f&fontAlignY=40&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=65&descSize=15"/>
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-f5f5f7?style=for-the-badge&logo=linkedin&logoColor=1d1d1f)](https://www.linkedin.com/in/pedro-ataide-costa/)
-[![GitHub](https://img.shields.io/badge/GitHub-f5f5f7?style=for-the-badge&logo=github&logoColor=1d1d1f)](https://github.com/pmac0S)
-[![Gmail](https://img.shields.io/badge/Gmail-f5f5f7?style=for-the-badge&logo=gmail&logoColor=1d1d1f)](mailto:pmacosta.oficial@gmail.com)
-[![Projects](https://img.shields.io/badge/Projects-f5f5f7?style=for-the-badge&logo=github&logoColor=1d1d1f)](https://github.com/yuk1407/Projeto-de-FP)
-[![Portfolio](https://img.shields.io/badge/Portfolio-f5f5f7?style=for-the-badge&logo=safari&logoColor=1d1d1f)](https://pmac0s.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-ataide-costa/)
+[![GitHub](https://img.shields.io/badge/GitHub-24292E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pmac0S)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pmacosta.oficial@gmail.com)
+[![Projects](https://img.shields.io/badge/Projects-8957E5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuk1407/Projeto-de-FP)
+[![Portfolio](https://img.shields.io/badge/Portfolio-007AFF?style=for-the-badge&logo=safari&logoColor=white)](https://pmac0s.github.io/)
 
 </div>
+
+
 
 
 ---
