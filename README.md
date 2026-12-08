@@ -1,17 +1,15 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=160&section=header&text=Pedro%20Ataide&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=58&descSize=15"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:d4d4d4,100:ffffff&height=160&section=header&text=Pedro%20Ataide&fontSize=42&fontColor=111111&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=58&descSize=15"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-ataide-costa/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pmac0S)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pmacosta.oficial@gmail.com)
-[![View Project](https://img.shields.io/badge/View_Project-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuk1407/Projeto-de-FP)
+[![View Project](https://img.shields.io/badge/View_Project-ffffff?style=for-the-badge&logo=github&logoColor=black)](https://github.com/yuk1407/Projeto-de-FP)
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292e?style=for-the-badge&logo=safari&logoColor=white)](https://pmac0s.github.io/)
 
 </div>
-
----
-
 
 ---
 
@@ -24,8 +22,6 @@ I'm passionate about **software development, computer hardware and understanding
 My dream is to one day surpass [Linus Torvalds](https://github.com/torvalds) in the number of commits on GitHub.
 
 ---
-
-
 
 ## Tech Stack
 
@@ -52,8 +48,6 @@ My dream is to one day surpass [Linus Torvalds](https://github.com/torvalds) in 
 
 ---
 
-
-
 ## Featured Project
 
 ### [SentinelaLog](https://github.com/yuk1407/Projeto-de-FP)
@@ -64,13 +58,6 @@ The system focuses on access management, suspicious activity detection, security
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-21262d?style=flat-square)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-1f6feb?style=flat-square)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-ffffff?style=flat-square)
 
 ---
-
-
-
----
-
-
-
