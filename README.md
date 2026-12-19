@@ -30,7 +30,6 @@ My dream is to one day surpass [Linus Torvalds](https://github.com/torvalds) in 
 
 ---
 
-## Tech Stack
 
 ### Languages
 
