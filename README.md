@@ -1,7 +1,3 @@
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=pmac0S&label=PROFILE+VIEWS&color=24292E&style=for-the-badge" alt="Profile Views"/>
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,100:f5f5f7&height=160&section=header&text=Pedro%20Ataide&fontSize=42&fontColor=1d1d1f&fontAlignY=40&desc=Computer%20Science%20Student%20%7C%20CESAR%20School&descAlignY=65&descSize=15"/>
